@@ -1,0 +1,6 @@
+print("This is the steps of my routine")
+print("in the morning i wake up and brush my teeth and after that i bath")
+print("in the morning i eat my breakfast")
+print("in the morning i wear clean clothes")
+print("i apply mousturizer and and comb my hair")
+print("hours i read in a week :",7*7)
