@@ -1,0 +1,15 @@
+import keyword
+person_name = input("enter your name : ")
+goal_name = input("enter your goal : ")
+target_month = input("enter when you want to have finihed : ")
+daily_minutes = 30
+print("\nmy personal goal plan\n")
+print("name:",person_name)
+print("daily practice:",daily_minutes,"minutes")
+print("status:",end="")
+print("not started")
+print("reminder:",end=" _ ")
+print("practice every day!")
+print(person_name,"plans to work on",goal_name,"for",daily_minutes,"mintues every day until",target_month)
+print("\nwords pyhton has reserverd for itself:\n")
+print(keyword.kwlist)
